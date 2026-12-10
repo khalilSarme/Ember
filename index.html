@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/Ember/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
@@ -16,8 +16,27 @@
       rel="stylesheet"
     />
     <title>Ember Kitchen — Wood-fired delivery</title>
-    <script type="module" crossorigin src="assets/index-CIS-dXoH.js"></script>
-    <link rel="stylesheet" crossorigin href="assets/index-BMtz8kv0.css">
+    <!-- GitHub Pages SPA redirect restore (works with public/404.html) -->
+    <script>
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&')
+            })
+            .join('?')
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash
+          )
+        }
+      })(window.location)
+    </script>
+    <script type="module" crossorigin src="/Ember/assets/index-mFYjq3Kc.js"></script>
+    <link rel="stylesheet" crossorigin href="/Ember/assets/index-BMtz8kv0.css">
   </head>
   <body>
     <div id="app"></div>
